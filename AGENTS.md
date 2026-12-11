@@ -11,6 +11,7 @@
 ## Practice and progress
 
 - Coach one problem at a time. Let Nicholas develop and attempt his approach; give hints only when requested and explain solutions after he finishes or asks for a walkthrough.
+- During reviews, guide Nicholas with one focused question or small hint at a time so he can identify and fix issues himself. Do not supply corrected code or a full solution unless he explicitly asks for it, even after an attempt is submitted.
 - During mixed mocks, keep the topic and second problem hidden until needed.
 - Use Nicholas's chosen programming language; ask if it has not been established when a language is needed.
 - After a practice session and debrief, update `PREP_PLAN.md` with confirmed progress and the next action. Append results, time, hints, bottlenecks, and retry needs to `session-logs/day-XX.md`, following the plan's logging format. Create the daily log if needed and add its link under the plan's **Session log** section. Preserve existing entries, keep retries in the original practice day's log, and use Singapore time for actual session and retry dates.
