@@ -5,9 +5,9 @@ This file is Nicholas's 30-day plan and progress tracker for Google SWE intervie
 ## Current state
 
 - Planned start: 9 December 2026 (Singapore time).
-- Last updated: 10 December 2026 (Singapore time).
-- Next action: Day 3 Q1 — Valid Palindrome. Retry Day 2 Q2 from a blank Doc on 13 December 2026 (SGT), including an independent prefix-sum implementation and dry run.
-- Progress: Days 1–2 complete. Day 2 Q1 (~5 minutes): independent prefix/suffix approach, corrected revision passed seven cases. Day 2 Q2: independent O(n²) table approach, reduced to O(1) space with coaching; running-sum code passed eight cases. O(n) prefix-sum/frequency-map solution required a hint and walkthrough; Nicholas explained the core idea back and confirmed understanding. Independent optimized implementation remains unverified and is due for retry. Recruiter guide pp. 3–4 confirmed by Nicholas's request to log Day 2 completion after the reading check. Review saved in `day-02/review.md`.
+- Last updated: 11 December 2026 (Singapore time).
+- Next action: Day 3 Q2 — 3Sum. Retry Day 3 Q1 from a blank Doc on 14 December 2026 (SGT), focusing on O(1) space and safe pointer boundaries. Retry Day 2 Q2 from a blank Doc on 13 December 2026 (SGT), including an independent prefix-sum implementation and dry run.
+- Progress: Day 3 Q1 reviewed: initial independent algorithm in 8 minutes, correct O(n) time / O(n) space analysis. O(1)-space main2 required boundary hints and a supplied loop walkthrough; final saved main2 passed 13 cases. Retry 14 December 2026 (SGT). Days 1–2 complete. Day 2 Q1 (~5 minutes): independent prefix/suffix approach, corrected revision passed seven cases. Day 2 Q2: independent O(n²) table approach, reduced to O(1) space with coaching; running-sum code passed eight cases. O(n) prefix-sum/frequency-map solution required a hint and walkthrough; Nicholas explained the core idea back and confirmed understanding. Independent optimized implementation remains unverified and is due for retry. Recruiter guide pp. 3–4 confirmed by Nicholas's request to log Day 2 completion after the reading check. Review saved in `day-02/review.md`.
 - Interview language: JavaScript (used for the Two Sum attempt).
 - Interview date and whether system design is in scope: Unconfirmed.
 - Month-two priorities: To be chosen after the mixed mocks.
@@ -19,6 +19,7 @@ This file is Nicholas's 30-day plan and progress tracker for Google SWE intervie
 3. Use the two planned LeetCode questions for ordinary practice. If Nicholas asks for an unseen mock and already knows a scheduled question, substitute an original medium or another unfamiliar LeetCode medium. Log the substitution and link it if available.
 4. After the session, update this same Markdown file with confirmed progress. In the daily checklist, mark an item complete once it has been attempted and reviewed. Note separately whether the solution was independent, needed a hint, or is due for a retry. Mark readings complete only when Nicholas confirms them. Put the next action and latest date in **Current state**. Append a short dated entry to `session-logs/day-XX.md` for the practice day and ensure **Session log** links to it. If you cannot write to the file directly, return an updated copy or a Markdown patch for Nicholas to save.
 5. Whenever a day is completed, create or update `day-XX/review.md` automatically as part of marking the day complete. Create the folder if needed. Follow `day-01/review.md`: succinct lessons learned, notable mistakes with corrections, and one short **Next time** reminder, based on actual attempts and debrief. Preserve useful existing notes and avoid duplicates; do not wait for a separate request.
+6. Read [RETRY.md](RETRY.md) before choosing practice to identify due or overdue retries. Automatically update it whenever a retry is scheduled, rescheduled, or reviewed, recording the question, original practice day, scheduled date (SGT), focus, and status. Keep pending entries in date order and retain completed history with actual completion dates and outcomes. Preserve prior dates and attempts when another retry is needed, keep the tracker consistent with this plan and the original day's session log, and never infer completion from a scheduled date passing.
 
 Daily reviews should focus on conceptual, algorithmic, complexity, constraint, and language/API misunderstandings. Omit incidental typos and spelling mistakes.
 
@@ -45,6 +46,7 @@ Detailed entries live in `session-logs/day-XX.md`, one file per practice day. Re
 
 - [Day 1 — 9 December 2026 (SGT)](session-logs/day-01.md)
 - [Day 2 — 10 December 2026 (SGT)](session-logs/day-02.md)
+- [Day 3 — 11 December 2026 (SGT)](session-logs/day-03.md)
 
 After each session, append a dated entry to the corresponding day's file, creating it and adding a link here if needed. Keep retries in the original practice day's file and use the actual retry date (SGT). Preserve existing entries and use this format:
 
@@ -68,7 +70,7 @@ Two questions and one recruiter-supplied resource per day. An easy warm-up is ma
 
 ### Day 3 — Two pointers
 
-- [ ] Q1 · **Easy** · [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
+- [x] Q1 · **Easy** · [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) · 8-minute initial attempt; independent algorithm and correct O(n) time / O(n) space analysis. O(n)-time / O(1)-space `main2` passed 13 cases after boundary hints and a supplied loop walkthrough. Retry 14 December 2026 (SGT).
 - [ ] Q2 · **Medium** · [3Sum](https://leetcode.com/problems/3sum/)
 - [ ] Reading or video · [Google’s coding prep video](https://youtu.be/6ZZX9iIgFoo) · Watch the full video. Note how to explain and test your code. (6 min)
 
