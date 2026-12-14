@@ -5,10 +5,10 @@ This file is Nicholas's 30-day plan and progress tracker for Google SWE intervie
 ## Current state
 
 - Planned start: 9 December 2026 (SGT). Last updated: 14 December 2026 (SGT).
-- Progress: Days 1–4 complete, including assigned readings. No exercise currently in progress.
-- Next action: Day 5 Q1 — Maximum Average Subarray I.
-- Retries: All retries due through 14 December completed and reviewed. Boats to Save People remains pending for 17 December; see [scheduled retries](RETRY.md#scheduled). Valid Palindrome follow-up cancelled at Nicholas's request.
-- Latest activity: Day 2/3 retries completed on 14 December, 10 minutes each; see the final retry entries in [Day 3 log](session-logs/day-03.md) and completed history in [RETRY.md](RETRY.md#completed). Detailed results stay in logs and daily reviews.
+- Progress: Days 1–5 complete, including assigned resources. Day 5 Q1 independent in 5 minutes; Q2 approximately 10 minutes with guided window-state corrections.
+- Next action: Day 6 Q1 — Permutation in String.
+- Retries: All due through 14 December reviewed. Boats to Save People and Longest Substring Without Repeating Characters pending for 17 December; see [scheduled retries](RETRY.md#scheduled). Palindrome follow-up cancelled at Nicholas's request.
+- Latest activity: Day 5 completed on 14 December; video completion confirmed and [review](day-05/review.md) saved. See [Day 5 log](session-logs/day-05.md) for outcomes.
 - Interview language: JavaScript.
 - Interview date and system-design scope: Unconfirmed. Month-two priorities: choose after mixed mocks.
 
@@ -45,6 +45,7 @@ Detailed entries live in `session-logs/day-XX.md`, one file per practice day. Th
 - [Day 2 — 10 December 2026 (SGT)](session-logs/day-02.md)
 - [Day 3 — 11 December 2026 (SGT)](session-logs/day-03.md)
 - [Day 4 — 14 December 2026 (SGT)](session-logs/day-04.md)
+- [Day 5 — 14 December 2026 (SGT)](session-logs/day-05.md)
 
 At a completed debrief, retry status change, day completion, or explicit save request, append a dated entry to the corresponding day's file, creating it and adding a link here if needed. Consolidate intermediate corrections into that checkpoint entry. Keep retries in the original practice day's file and use the actual retry date (SGT). Preserve existing entries and use this format:
 
@@ -78,11 +79,11 @@ Two questions and one recruiter-supplied resource per day. An easy warm-up is ma
 - [x] Q2 · **Medium** · [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) · Sorting/heaviest-person hint; guided fixes for singleton handling, two-person capacity, and pointer/sort consistency. Final algorithm passed 3,000 cases. O(n log n) time debrief complete; O(1) explicit auxiliary state plus engine-dependent sort workspace. Initial attempt approximately 20 minutes excluding review (user reported); retry 17 December 2026 (SGT).
 - [x] Reading or video · [Big-O Cheat Sheet](https://www.bigocheatsheet.com/) · Array operations and sorting costs reviewed; completion confirmed by Nicholas on 14 December 2026 (SGT). Actual reading time unreported.
 
-### Day 5 — Sliding windows
+### Day 5 — Sliding windows — Complete
 
-- [ ] Q1 · **Easy** · [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/)
-- [ ] Q2 · **Medium** · [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
-- [ ] Reading or video · [Google’s coding prep video](https://youtu.be/6ZZX9iIgFoo) · Revisit 1:30–3:17. Then state what your window tracks as you solve. (4 min)
+- [x] Q1 · **Easy** · [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) · Independent sliding-window solution passed 112,309 cases. Window-update reasoning and O(n) time / O(1) auxiliary space debrief complete. Attempt took 5 minutes (user reported); no retry scheduled.
+- [x] Q2 · **Medium** · [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · Approximately 10 minutes excluding review; independent Set/window approach with guided fixes to return, measuring only a valid window, and initialization. Final code passed 19,539 cases. O(n) time; O(min(n, A)) auxiliary space, constant for fixed alphabet. Retry 17 December 2026 (SGT).
+- [x] Reading or video · [Google’s coding prep video](https://youtu.be/6ZZX9iIgFoo) · Segment 1:30–3:17 completed; confirmed by Nicholas on 14 December 2026 (SGT). Actual viewing time unreported.
 
 ### Day 6 — Sliding windows
 
