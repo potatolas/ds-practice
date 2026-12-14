@@ -5,6 +5,7 @@
 - **Valid Palindrome:** Compare characters in the original string for O(n) time and O(1) extra space. Each pointer moves only inward, so nested skip loops remain linear.
 - **Pointer boundaries:** Guard character access while skipping. When pointers meet or cross, all required pairs have matched; punctuation-only input is a palindrome.
 - **3Sum:** Enforce a canonical triplet order to avoid duplicates, and check frequencies when values repeat. Calculate complements from the same values used in the returned triplet.
+- **3Sum without sorting:** Indices in a deduplicated array can define a consistent triplet order even when values are unsorted. Keep the frequency Map separate from the unique-value index Map; frequencies ensure enough distinct input elements exist. This version takes O(n + u²) expected time and O(u) auxiliary space for u distinct values.
 - **Complexity:** The pair/Map 3Sum solution takes O(n²) expected time and O(n) auxiliary space; returned triplets can require O(n²) space.
 
 ## Notable mistakes
