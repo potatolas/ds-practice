@@ -12,4 +12,6 @@
 - Initially confused the target subarray sum with the prefix to remove. Subtract an earlier prefix from the current prefix to leave k; this gives `sum - k`, not `k - sum`.
 - Clarified frequency-map meaning: key = prefix sum, value = number of occurrences. Look up `sum - k` before recording the current sum. Initialize with `new Map([[0, 1]])` so subarrays starting at index 0 count; the outer array contains key-value pairs. `?? 0` supplies zero when a key is absent.
 
-**Next time:** Derive `currentPrefix - earlierPrefix = k` before coding. Retry Subarray Sum Equals K from a blank Doc on 13 December (SGT); the O(n) solution required a hint and walkthrough, and an independent implementation remains unverified.
+- **Retry — 14 December:** Recovered the O(n) algorithm in 10 minutes; final revision passed 27,336 cases after execution fixes. A separate `sum === k` check can replace seeding the empty prefix, provided frequency matches are counted independently too. Query before inserting to avoid counting an empty subarray when k = 0.
+
+**Next time:** Derive `currentPrefix - earlierPrefix = k`, describe the Map as counts of earlier prefixes, and dry-run repeated zero prefixes before submitting.
