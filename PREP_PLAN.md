@@ -4,29 +4,25 @@ This file is Nicholas's 30-day plan and progress tracker for Google SWE intervie
 
 ## Current state
 
-- Planned start: 9 December 2026 (Singapore time).
-- Last updated: 14 December 2026 (Singapore time).
-- Next action: Day 5 Q1 — Maximum Average Subarray I. All retries due through 14 December 2026 (SGT) have been attempted and reviewed. Day 4 Q2 — Boats to Save People remains scheduled 17 December. Valid Palindrome follow-up was cancelled at Nicholas’s request.
-- Progress: 3Sum retry completed/reviewed 14 December 2026 (SGT): independent unique-value/index-order algorithm; focused review corrected Map target and counts built from deduplicated values. Final code passed 19,504 reference comparisons; uniqueness and O(u) auxiliary space debrief complete. Nicholas stated O(n²) worst-case time; refined to O(n + u²) expected time. Retry took 10 minutes excluding review (user reported); concluded after requested sorted two-pointer walkthrough, understanding confirmed but independent implementation of that alternative unverified. No further retry scheduled. Valid Palindrome retry reviewed on 14 December 2026 (SGT): independent O(1)-space approach; guided boundary and digit-range fixes, final code passed 28,638 reference comparisons. O(n) time / O(1) space debrief complete; retry completed in 10 minutes excluding review (user reported). No further palindrome retry scheduled; follow-up cancelled at Nicholas’s request on 14 December. Days 1–4 complete. Day 4 Big-O Cheat Sheet reading confirmed by Nicholas on 14 December 2026 (SGT); daily review saved in day-04/review.md. Day 4 Q2 attempted and reviewed with a sorting/heaviest-person hint and focused review questions. Final algorithm passed 3,000 cases; Nicholas explained why an unpairable heaviest person must go alone. Sorting time and sort-reference semantics were corrected in debrief; total O(n log n) time confirmed, O(1) explicit auxiliary state plus engine-dependent sort workspace. Initial attempt approximately 20 minutes excluding review (user reported). Retry 17 December 2026 (SGT). Day 4 Q1 attempted and reviewed: independent two-pointer approach; running-maximum update corrected after a focused review question. Saved revision passed 21,843 cases. Nicholas explained the shorter-line discard argument and correctly stated O(n) time / O(1) auxiliary space; initial attempt 5 minutes excluding review (user reported). No retry scheduled for Q1. Day 3 video completion confirmed by Nicholas; daily review saved in day-03/review.md. Day 3 Q2 supplementary mainNoSort verified with 19,554 reference comparisons; unique-value index ordering avoids sorting, with O(n + u²) expected time and O(u) auxiliary space for u distinct values. Blank-Doc retry completed/reviewed 14 December 2026 (SGT), as recorded above. Day 3 Q2 reviewed: independent pair/Map approach, duplicate and multiplicity corrections guided with counterexamples; final code passed 3,398 reference comparisons after loop-bound fixes. O(n²) time, O(n) auxiliary space, O(n²) worst-case including output; initial attempt approximately 20 minutes excluding review (user reported). Retry 14 December 2026 (SGT). Day 3 Q1 reviewed: initial independent algorithm in 8 minutes, correct O(n) time / O(n) space analysis. O(1)-space main2 required boundary hints and a supplied loop walkthrough; final saved main2 passed 13 cases. Retry 14 December 2026 (SGT). Day 2 Q1 (~5 minutes): independent prefix/suffix approach, corrected revision passed seven cases. Day 2 Q2: independent O(n²) table approach, reduced to O(1) space with coaching; running-sum code passed eight cases. O(n) prefix-sum/frequency-map solution required a hint and walkthrough; Nicholas explained the core idea back and confirmed understanding. Independent optimized algorithm implemented on retry on 14 December 2026 (SGT), 10 minutes; execution fixes guided in review, final code passed 27,336 cases. Query-before-insert debrief complete; O(n) expected time / O(n) space confirmed. Retry completed; no further retry scheduled. Recruiter guide pp. 3–4 confirmed by Nicholas's request to log Day 2 completion after the reading check. Review saved in `day-02/review.md`.
-- Interview language: JavaScript (used for the Two Sum attempt).
-- Interview date and whether system design is in scope: Unconfirmed.
-- Month-two priorities: To be chosen after the mixed mocks.
+- Planned start: 9 December 2026 (SGT). Last updated: 14 December 2026 (SGT).
+- Progress: Days 1–4 complete, including assigned readings. No exercise currently in progress.
+- Next action: Day 5 Q1 — Maximum Average Subarray I.
+- Retries: All retries due through 14 December completed and reviewed. Boats to Save People remains pending for 17 December; see [scheduled retries](RETRY.md#scheduled). Valid Palindrome follow-up cancelled at Nicholas's request.
+- Latest activity: Day 2/3 retries completed on 14 December, 10 minutes each; see the final retry entries in [Day 3 log](session-logs/day-03.md) and completed history in [RETRY.md](RETRY.md#completed). Detailed results stay in logs and daily reviews.
+- Interview language: JavaScript.
+- Interview date and system-design scope: Unconfirmed. Month-two priorities: choose after mixed mocks.
 
 ## Instructions for the next agent
 
-1. Read **Current state**, the checkboxes, and the latest linked daily log under **Session log**. Resume from the latest recorded next action. Report what is next in one sentence and start the exercise when Nicholas asks to practice.
-2. Coach one problem at a time. Let Nicholas clarify and develop his approach. Answer scope questions directly. Give a small hint only when requested and save solution explanations until he has finished or asks for a walkthrough. For mixed mocks, keep the topic and second problem hidden until needed.
-   - Nicholas's coaching preference: during reviews, use one focused question or small hint at a time to help him identify and fix issues himself. Supply corrected code or full solutions only when explicitly requested, even after he submits an attempt.
-3. Use the two planned LeetCode questions for ordinary practice. If Nicholas asks for an unseen mock and already knows a scheduled question, substitute an original medium or another unfamiliar LeetCode medium. Log the substitution and link it if available.
-4. After the session, update this same Markdown file with confirmed progress. In the daily checklist, mark an item complete once it has been attempted and reviewed. Note separately whether the solution was independent, needed a hint, or is due for a retry. Mark readings complete only when Nicholas confirms them. Put the next action and latest date in **Current state**. Append a short dated entry to `session-logs/day-XX.md` for the practice day and ensure **Session log** links to it. If you cannot write to the file directly, return an updated copy or a Markdown patch for Nicholas to save.
-5. Whenever a day is completed, create or update `day-XX/review.md` automatically as part of marking the day complete. Create the folder if needed. Follow `day-01/review.md`: succinct lessons learned, notable mistakes with corrections, and one short **Next time** reminder, based on actual attempts and debrief. Preserve useful existing notes and avoid duplicates; do not wait for a separate request.
-6. Read [RETRY.md](RETRY.md) before choosing practice to identify due or overdue retries. Automatically update it whenever a retry is scheduled, rescheduled, or reviewed, recording the question, original practice day, scheduled date (SGT), focus, and status. Keep pending entries in date order and retain completed history with actual completion dates and outcomes. Preserve prior dates and attempts when another retry is needed, keep the tracker consistent with this plan and the original day's session log, and never infer completion from a scheduled date passing.
+- Follow [AGENTS.md](AGENTS.md) for coaching, selective reading, and checkpoint updates. Reuse context already loaded in this session.
+- Read only **Current state** at session start; before choosing practice, load the relevant day under **30-day checklist** and **Scheduled** in RETRY.md. Use heading searches and bounded reads rather than printing whole files.
+- Load **Interview format and practice routine** once when beginning practice if not already in context. Use the planned questions; for a requested unseen mock, substitute an unfamiliar medium if Nicholas knows the scheduled question, and log the substitution.
+- For a new day, the checklist and Current state normally suffice. For a retry or unfinished review, read the relevant problem's latest entries in its original day's log. Consult older entries only to resolve gaps or contradictions. Do not choose progress from the calendar.
+- Keep Current state short (about 150 words): current progress, active exercise, next action, retry pointer, and latest-activity link. Keep detailed outcomes in session logs, not a growing progress paragraph.
 
-Daily reviews should focus on conceptual, algorithmic, complexity, constraint, and language/API misunderstandings. Omit incidental typos and spelling mistakes.
+To resume in another agent:
 
-To start in any agent, attach or open this file and say:
-
-> Read PREP_PLAN.md and the latest linked session log, then start my next interview-prep exercise. Ask one question at a time and wait for my attempt. Update the plan and the corresponding daily session log after we debrief.
+> Read Current state in PREP_PLAN.md, then load only the checklist, pending retries, and exercise history needed for my next practice. Coach one question at a time and save progress after the debrief.
 
 ## Interview format and practice routine
 
@@ -43,14 +39,14 @@ The recruiter PDF is split across Days 1 and 2 and revisited before the final mo
 
 ## Session log
 
-Detailed entries live in `session-logs/day-XX.md`, one file per practice day. Read the latest day's linked log before choosing the next exercise; consult earlier logs for retries or relevant history.
+Detailed entries live in `session-logs/day-XX.md`, one file per practice day. This index is for lookup, not mandatory reading. Read only entries relevant to a retry, unfinished review, or missing context; the numerically latest day is not necessarily the latest activity.
 
 - [Day 1 — 9 December 2026 (SGT)](session-logs/day-01.md)
 - [Day 2 — 10 December 2026 (SGT)](session-logs/day-02.md)
 - [Day 3 — 11 December 2026 (SGT)](session-logs/day-03.md)
 - [Day 4 — 14 December 2026 (SGT)](session-logs/day-04.md)
 
-After each session, append a dated entry to the corresponding day's file, creating it and adding a link here if needed. Keep retries in the original practice day's file and use the actual retry date (SGT). Preserve existing entries and use this format:
+At a completed debrief, retry status change, day completion, or explicit save request, append a dated entry to the corresponding day's file, creating it and adding a link here if needed. Consolidate intermediate corrections into that checkpoint entry. Keep retries in the original practice day's file and use the actual retry date (SGT). Preserve existing entries and use this format:
 
 - YYYY-MM-DD (SGT) | Day and problem | Time | Independent / hinted / unfinished | Tests or result | Main bottleneck | Retry date or next action
 

@@ -1,21 +1,23 @@
 # Project instructions
 
-## Required context
+## Read only the context needed
 
-- At the start of every session, read `PREP_PLAN.md` in the project root before responding to project work or making changes. Read it again after context compaction if its contents are no longer available.
-- Treat that file as the source of truth for Nicholas's Google SWE interview preparation plan, coaching routine, progress, and next action. Follow its **Instructions for the next agent**.
-- Check **Current state**, the daily checkboxes, and the latest daily log linked under **Session log** before choosing the next exercise. Consult earlier logs for retries or relevant history. Do not infer progress from the calendar or assume an unrecorded exercise or reading is complete.
-- Read `RETRY.md` before choosing practice to identify due or overdue retries. Keep pending retries visible until actually attempted and reviewed; a scheduled date passing does not mean completion.
-- If the plan or required session log is missing or unreadable, report that and ask for the missing context before proceeding with interview practice.
+- At session start, read only **Current state** in PREP_PLAN.md before project work. It is the handoff for progress and next action. Reuse loaded context throughout the session; after compaction, reload that section and only the active exercise context that is missing.
+- Before choosing practice, read the relevant day's checklist in PREP_PLAN.md and **Scheduled** in RETRY.md, unless already current in context. Read **Interview format and practice routine** once when beginning practice. Follow **Instructions for the next agent** for routing.
+- For a retry or unfinished review, read the relevant problem's latest entries in its original day's session log. Consult older history only for missing or conflicting context. A new day does not require reading all previous logs.
+- For code checks, read the submitted file; for explanations and small follow-ups, use the conversation. Do not reload the plan or logs on every request. Search headings and read bounded sections instead of whole files.
+- Never infer completion from dates or unrecorded work. Pending retries stay pending until attempted and reviewed. If required context is missing or unreadable, ask for that context before dependent practice.
 
-## Practice and progress
+## Coaching
 
-- Coach one problem at a time. Let Nicholas develop and attempt his approach; give hints only when requested and explain solutions after he finishes or asks for a walkthrough.
-- During reviews, guide Nicholas with one focused question or small hint at a time so he can identify and fix issues himself. Do not supply corrected code or a full solution unless he explicitly asks for it, even after an attempt is submitted.
+- Coach one problem at a time in Nicholas's chosen language (see Current state; ask if unknown). Let him develop his approach; give hints only when requested.
+- During reviews, give one focused question or small hint at a time. Supply corrected code or full solutions only when explicitly requested, even after submission.
 - During mixed mocks, keep the topic and second problem hidden until needed.
-- Use Nicholas's chosen programming language; ask if it has not been established when a language is needed.
-- After a practice session and debrief, update `PREP_PLAN.md` with confirmed progress and the next action. Append results, time, hints, bottlenecks, and retry needs to `session-logs/day-XX.md`, following the plan's logging format. Create the daily log if needed and add its link under the plan's **Session log** section. Preserve existing entries, keep retries in the original practice day's log, and use Singapore time for actual session and retry dates.
-- Whenever a retry is scheduled, rescheduled, or reviewed, automatically update `RETRY.md` with the question, original practice day, scheduled date (SGT), focus, and status. Keep pending entries in date order. On completion, move the entry to completed history with the actual date and outcome; preserve prior attempts and dates if another retry is needed. Keep it consistent with `PREP_PLAN.md` and the original day's session log, without waiting for a separate request.
-- Whenever a day is completed, automatically create or update `day-XX/review.md` (for example, `day-01/review.md`), creating the folder if needed. Keep it succinct: lessons learned, notable mistakes and their corrections, and one short reminder for next time. Base it on the actual attempts and debrief; use `day-01/review.md` as the format reference. Preserve existing useful notes and avoid duplicate entries. Include this step when marking the day complete without waiting for a separate request.
-- Keep the changing plan and progress in `PREP_PLAN.md`, detailed session history in `session-logs/`, and daily lessons in `day-XX/review.md` rather than duplicating them here.
-- In daily reviews, focus on conceptual, algorithmic, complexity, constraint, and language/API misunderstandings. Omit incidental typos and spelling mistakes.
+
+## Save at meaningful checkpoints
+
+- Save after an exercise's completed debrief, a retry status change, day completion, or an explicit save request. Consolidate intermediate corrections and clarifications; do not write progress files after every small exchange. If work stops mid-exercise, save a brief handoff with the unresolved issue.
+- Update Current state and the relevant checklist with confirmed progress and next action. Keep Current state compact; detailed history belongs in session-logs/day-XX.md using PREP_PLAN.md's logging format. Record results, time, independence/hints, bottleneck, and retry needs; mark readings only after confirmation.
+- Whenever a retry is scheduled, rescheduled, cancelled, or reviewed, update RETRY.md at that checkpoint. Include question/original day, scheduled date (SGT), focus, and status. Keep pending entries in date order; move reviewed attempts to completed history with actual date/outcome, preserving earlier dates and any follow-up. Keep the plan and original day's log consistent; retries stay in the original day's log.
+- On day completion, automatically create/update day-XX/review.md using day-01/review.md as the format reference: succinct lessons, notable mistakes/corrections, and one **Next time** reminder. Preserve useful notes and omit incidental typos. Update existing lessons after relevant retry debriefs without duplicating entries.
+- Use Singapore time for dates. Preserve existing session history and links. Keep coaching rules here, current state/checklist in PREP_PLAN.md, retry status in RETRY.md, detailed attempts in session-logs/, and lessons in daily reviews.
