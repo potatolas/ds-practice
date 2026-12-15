@@ -4,11 +4,11 @@ This file is Nicholas's 30-day plan and progress tracker for Google SWE intervie
 
 ## Current state
 
-- Planned start: 9 December 2026 (SGT). Last updated: 14 December 2026 (SGT).
-- Progress: Days 1–5 complete, including assigned resources. Day 5 Q1 independent in 5 minutes; Q2 approximately 10 minutes with guided window-state corrections.
-- Next action: Day 6 Q1 — Permutation in String.
-- Retries: All due through 14 December reviewed. Boats to Save People and Longest Substring Without Repeating Characters pending for 17 December; see [scheduled retries](RETRY.md#scheduled). Palindrome follow-up cancelled at Nicholas's request.
-- Latest activity: Day 5 completed on 14 December; video completion confirmed and [review](day-05/review.md) saved. See [Day 5 log](session-logs/day-05.md) for outcomes.
+- Planned start: 9 December 2026 (SGT). Last updated: 15 December 2026 (SGT).
+- Progress: Days 1–6 complete, including assigned resources. Day 6 Q1 approximately 15 minutes; Q2 20 minutes, both excluding review.
+- Next action: Day 7 Q1 — Valid Parentheses.
+- Retries: Boats to Save People and Longest Substring Without Repeating Characters pending 17 December; Permutation in String pending 18 December. See [scheduled retries](RETRY.md#scheduled). Earlier due retries reviewed; palindrome follow-up cancelled.
+- Latest activity: Day 6 completed on 15 December; video confirmed and [review](day-06/review.md) saved. See [Day 6 log](session-logs/day-06.md) for results.
 - Interview language: JavaScript.
 - Interview date and system-design scope: Unconfirmed. Month-two priorities: choose after mixed mocks.
 
@@ -46,6 +46,7 @@ Detailed entries live in `session-logs/day-XX.md`, one file per practice day. Th
 - [Day 3 — 11 December 2026 (SGT)](session-logs/day-03.md)
 - [Day 4 — 14 December 2026 (SGT)](session-logs/day-04.md)
 - [Day 5 — 14 December 2026 (SGT)](session-logs/day-05.md)
+- [Day 6 — 15 December 2026 (SGT)](session-logs/day-06.md)
 
 At a completed debrief, retry status change, day completion, or explicit save request, append a dated entry to the corresponding day's file, creating it and adding a link here if needed. Consolidate intermediate corrections into that checkpoint entry. Keep retries in the original practice day's file and use the actual retry date (SGT). Preserve existing entries and use this format:
 
@@ -85,11 +86,11 @@ Two questions and one recruiter-supplied resource per day. An easy warm-up is ma
 - [x] Q2 · **Medium** · [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · Approximately 10 minutes excluding review; independent Set/window approach with guided fixes to return, measuring only a valid window, and initialization. Final code passed 19,539 cases. O(n) time; O(min(n, A)) auxiliary space, constant for fixed alphabet. Retry 17 December 2026 (SGT).
 - [x] Reading or video · [Google’s coding prep video](https://youtu.be/6ZZX9iIgFoo) · Segment 1:30–3:17 completed; confirmed by Nicholas on 14 December 2026 (SGT). Actual viewing time unreported.
 
-### Day 6 — Sliding windows
+### Day 6 — Sliding windows — Complete
 
-- [ ] Q1 · **Medium** · [Permutation in String](https://leetcode.com/problems/permutation-in-string/)
-- [ ] Q2 · **Medium** · [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
-- [ ] Reading or video · [Google’s coding walkthrough](https://youtu.be/Ti5vfu9arXQ) · Watch 0:00–7:00. Focus on clarification and trade-offs. (7 min)
+- [x] Q1 · **Medium** · [Permutation in String](https://leetcode.com/problems/permutation-in-string/) · Approximately 15 minutes excluding review; independent frequency-window approach with guided helper-return and outgoing-index fixes. Final code passed 43,565 comparisons. O(a + b) time debrief complete; fixed count arrays use O(1), temporary slice may use O(min(a,b)) space. Retry 18 December 2026 (SGT).
+- [x] Q2 · **Medium** · [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) · 20 minutes excluding review; independent frequency-window algorithm, setup omissions corrected after review. Final function passed 24,609 cases. Replacement formula and O(n) time / O(1) auxiliary space debrief complete. No retry at Nicholas’s request.
+- [x] Reading or video · [Google’s coding walkthrough](https://youtu.be/Ti5vfu9arXQ) · Segment 0:00–7:00 completed; confirmed by Nicholas on 15 December 2026 (SGT). Actual viewing time unreported.
 
 ### Day 7 — Stacks
 
