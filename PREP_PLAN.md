@@ -6,9 +6,9 @@ This file is Nicholas's 30-day plan and progress tracker for Google SWE intervie
 
 - Planned start: 9 December 2026 (SGT). Last updated: 17 December 2026 (SGT).
 - Progress: Days 1–8 complete, including resources. Day 8 Q1/Q2 took approximately 15/20 minutes, with approach/review guidance.
-- Next action: Boats to Save People retry from a blank Doc, then Longest Substring Without Repeating Characters; both due today, 17 December. Next new practice: Day 9 Q1.
-- Retries: Two pending 17 December; Permutation in String 18 December; Daily Temperatures 19 December; Decode String 20 December. See [scheduled retries](RETRY.md#scheduled).
-- Latest activity: Day 8 reading confirmed and [review](day-08/review.md) saved; see [Day 8 log](session-logs/day-08.md). Keep topic labels visible per Nicholas's preference.
+- Next action: Day 9 Q1 — Binary Search. Both retries due 17 December reviewed.
+- Retries: Permutation in String pending 18 December; Daily Temperatures 19 December; Decode String and Boats reasoning/complexity follow-up 20 December. See [scheduled retries](RETRY.md#scheduled).
+- Latest activity: Longest Substring retry reviewed: 3-minute independent approach, loop typo corrected after prompt; no further retry. See [Day 5 log](session-logs/day-05.md). Keep topic labels visible per Nicholas's preference.
 - Interview language: JavaScript.
 - Interview date and system-design scope: Unconfirmed. Month-two priorities: choose after mixed mocks.
 
