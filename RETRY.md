@@ -9,6 +9,8 @@ All dates use Singapore time (SGT). Retry from a blank Doc without referring to 
 | 2026-12-17 | Day 4 Q2 — Boats to Save People | Enforce at most two people per boat; align sort direction and pointer roles, handle a singleton, explain greedy pairing and sorting time/space. [Session log](session-logs/day-04.md) | Pending |
 | 2026-12-17 | Day 5 Q2 — Longest Substring Without Repeating Characters | Initialize from processed characters; restore uniqueness before measuring the window, explain monotonic pointers and character-set space bounds. [Session log](session-logs/day-05.md) | Pending |
 | 2026-12-18 | Day 6 Q1 — Permutation in String | Derive outgoing/incoming window indices independently; handle length mismatch explicitly and explain count matching, time, and slice allocation. [Session log](session-logs/day-06.md) | Pending |
+| 2026-12-19 | Day 8 Q1 — Daily Temperatures | Derive unresolved-day stack reasoning; guard an empty stack before reading its top; explain push-once/pop-at-most-once O(n) time and O(n) space. [Session log](session-logs/day-08.md) | Pending |
+| 2026-12-20 | Day 8 Q2 — Decode String | Save and restore outer prefix/count at brackets; parse multi-digit counts; dry-run nesting and plain suffixes; explain decoded-output and intermediate-copying costs. [Session log](session-logs/day-08.md) | Pending |
 
 ## Completed
 

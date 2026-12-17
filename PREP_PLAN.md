@@ -4,11 +4,11 @@ This file is Nicholas's 30-day plan and progress tracker for Google SWE intervie
 
 ## Current state
 
-- Planned start: 9 December 2026 (SGT). Last updated: 15 December 2026 (SGT).
-- Progress: Days 1–7 complete, including assigned resources. Day 7 Q1/Q2 took 5 minutes each; no retries scheduled for either.
-- Next action: Day 8 Q1 — Daily Temperatures.
-- Retries: Boats to Save People and Longest Substring Without Repeating Characters pending 17 December; Permutation in String pending 18 December. See [scheduled retries](RETRY.md#scheduled). Earlier due retries reviewed; palindrome follow-up cancelled.
-- Latest activity: Day 7 completed on 15 December; reading confirmed and [review](day-07/review.md) saved. See [Day 7 log](session-logs/day-07.md) for results.
+- Planned start: 9 December 2026 (SGT). Last updated: 17 December 2026 (SGT).
+- Progress: Days 1–8 complete, including resources. Day 8 Q1/Q2 took approximately 15/20 minutes, with approach/review guidance.
+- Next action: Boats to Save People retry from a blank Doc, then Longest Substring Without Repeating Characters; both due today, 17 December. Next new practice: Day 9 Q1.
+- Retries: Two pending 17 December; Permutation in String 18 December; Daily Temperatures 19 December; Decode String 20 December. See [scheduled retries](RETRY.md#scheduled).
+- Latest activity: Day 8 reading confirmed and [review](day-08/review.md) saved; see [Day 8 log](session-logs/day-08.md). Keep topic labels visible per Nicholas's preference.
 - Interview language: JavaScript.
 - Interview date and system-design scope: Unconfirmed. Month-two priorities: choose after mixed mocks.
 
@@ -48,6 +48,7 @@ Detailed entries live in `session-logs/day-XX.md`, one file per practice day. Th
 - [Day 5 — 14 December 2026 (SGT)](session-logs/day-05.md)
 - [Day 6 — 15 December 2026 (SGT)](session-logs/day-06.md)
 - [Day 7 — 15 December 2026 (SGT)](session-logs/day-07.md)
+- [Day 8 — 16 December 2026 (SGT)](session-logs/day-08.md)
 
 At a completed debrief, retry status change, day completion, or explicit save request, append a dated entry to the corresponding day's file, creating it and adding a link here if needed. Consolidate intermediate corrections into that checkpoint entry. Keep retries in the original practice day's file and use the actual retry date (SGT). Preserve existing entries and use this format:
 
@@ -99,11 +100,11 @@ Two questions and one recruiter-supplied resource per day. An easy warm-up is ma
 - [x] Q2 · **Medium** · [Min Stack](https://leetcode.com/problems/min-stack/) · Independent 5-minute design; indexing and zero-fallback fixes guided in review. Final class passed 29,702 state checks. State-history reasoning, O(n) space, O(1) top/getMin and amortized O(1) array push/pop debrief complete. No retry, agreed with Nicholas.
 - [x] Reading or video · [Algorithms I](https://www.coursera.org/learn/algorithms-part1) · Stack operations and usage reviewed; confirmed by Nicholas on 15 December 2026 (SGT). Actual reading time unreported.
 
-### Day 8 — Stacks
+### Day 8 — Stacks — Complete
 
-- [ ] Q1 · **Medium** · [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)
-- [ ] Q2 · **Medium** · [Decode String](https://leetcode.com/problems/decode-string/)
-- [ ] Reading or video · [Algorithms I](https://www.coursera.org/learn/algorithms-part1) · Continue Stacks and Queues. Compare array and linked implementations. (10 min)
+- [x] Q1 · **Medium** · [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)
+- [x] Q2 · **Medium** · [Decode String](https://leetcode.com/problems/decode-string/)
+- [x] Reading or video · [Algorithms I](https://www.coursera.org/learn/algorithms-part1) · Continue Stacks and Queues. Compare array and linked implementations. (10 min)
 
 ### Day 9 — Binary search
 
