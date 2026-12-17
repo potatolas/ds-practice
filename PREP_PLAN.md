@@ -5,10 +5,10 @@ This file is Nicholas's 30-day plan and progress tracker for Google SWE intervie
 ## Current state
 
 - Planned start: 9 December 2026 (SGT). Last updated: 17 December 2026 (SGT).
-- Progress: Days 1–8 complete, including resources. Day 8 Q1/Q2 took approximately 15/20 minutes, with approach/review guidance.
-- Next action: Day 9 Q1 — Binary Search. Both retries due 17 December reviewed.
+- Progress: Days 1–8 complete, including resources. Day 9 Q1/Q2 complete: 3/5-minute independent attempts, with execution corrections during review.
+- Next action: Confirm Day 9 Big-O Cheat Sheet reading (5 min): array access and common sorting costs. Both retries due 17 December reviewed.
 - Retries: Permutation in String pending 18 December; Daily Temperatures 19 December; Decode String and Boats reasoning/complexity follow-up 20 December. See [scheduled retries](RETRY.md#scheduled).
-- Latest activity: Longest Substring retry reviewed: 3-minute independent approach, loop typo corrected after prompt; no further retry. See [Day 5 log](session-logs/day-05.md). Keep topic labels visible per Nicholas's preference.
+- Latest activity: Rotated-array minimum debrief saved in [Day 9 log](session-logs/day-09.md); no Day 9 retries per Nicholas’s request. Keep topic labels visible per Nicholas's preference.
 - Interview language: JavaScript.
 - Interview date and system-design scope: Unconfirmed. Month-two priorities: choose after mixed mocks.
 
@@ -49,6 +49,7 @@ Detailed entries live in `session-logs/day-XX.md`, one file per practice day. Th
 - [Day 6 — 15 December 2026 (SGT)](session-logs/day-06.md)
 - [Day 7 — 15 December 2026 (SGT)](session-logs/day-07.md)
 - [Day 8 — 16 December 2026 (SGT)](session-logs/day-08.md)
+- [Day 9 — 17 December 2026 (SGT)](session-logs/day-09.md)
 
 At a completed debrief, retry status change, day completion, or explicit save request, append a dated entry to the corresponding day's file, creating it and adding a link here if needed. Consolidate intermediate corrections into that checkpoint entry. Keep retries in the original practice day's file and use the actual retry date (SGT). Preserve existing entries and use this format:
 
@@ -108,8 +109,8 @@ Two questions and one recruiter-supplied resource per day. An easy warm-up is ma
 
 ### Day 9 — Binary search
 
-- [ ] Q1 · **Easy** · [Binary Search](https://leetcode.com/problems/binary-search/)
-- [ ] Q2 · **Medium** · [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
+- [x] Q1 · **Easy** · [Binary Search](https://leetcode.com/problems/binary-search/)
+- [x] Q2 · **Medium** · [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
 - [ ] Reading or video · [Big-O Cheat Sheet](https://www.bigocheatsheet.com/) · Review array access and compare common sorting costs. (5 min)
 
 ### Day 10 — Binary search
